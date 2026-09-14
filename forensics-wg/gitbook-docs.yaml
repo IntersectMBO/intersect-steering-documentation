@@ -1,0 +1,11 @@
+$schema: https://api.gitbook.com/gitbook-docs.yaml
+site:
+  title: Forensics Working Group
+  structure:
+    - type: space
+      key: space-1
+      title: Forensics Working Group
+      path: forensics-working-group
+      default: true
+      content:
+        directory: ./forensics-working-group
