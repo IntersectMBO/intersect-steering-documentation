@@ -9,6 +9,11 @@
 ## Committee Meeting Notes
 
 * [2026 Meeting Notes](committee-meeting-notes/2026-meeting-notes/README.md)
+  * [October 12 2026](committee-meeting-notes/2026-meeting-notes/october-12-2026.md)
+  * [October 5 2026](committee-meeting-notes/2026-meeting-notes/october-5-2026.md)
+  * [September 28 2026](committee-meeting-notes/2026-meeting-notes/september-28-2026.md)
+  * [September 14 2026](committee-meeting-notes/2026-meeting-notes/september-14-2026.md)
+  * [September 7 2026](committee-meeting-notes/2026-meeting-notes/september-7-2026.md)
   * [August 31 2026](committee-meeting-notes/2026-meeting-notes/august-31-2026.md)
   * [August 24 2026](committee-meeting-notes/2026-meeting-notes/august-24-2026.md)
   * [August 17 2026](committee-meeting-notes/2026-meeting-notes/august-17-2026.md)
